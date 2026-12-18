@@ -4,19 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="王写给 Cheryl 的胡志明市四天旅行杂志：封面、必办清单与目录。">
+<meta name="robots" content="noindex">
+<meta name="description" content="王写给 Cheryl 的胡志明市四天旅行杂志：封面与目录。">
 <meta name="theme-color" content="#6b1e32">
 <title>我们的第一次旅行｜胡志明市</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="images/saigon-river-night.jpg">
+<link rel="preload" as="image" href="images/saigon-river-night.webp" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="0">
 
 <header class="cover">
-  <img src="images/saigon-river-night.jpg" width="1600" height="1031" alt="夜晚的西贡河，岸边灯火与车流">
+  <img src="images/saigon-river-night.webp" width="1600" height="1031" alt="夜晚的西贡河，岸边灯火与车流" fetchpriority="high">
   <h1 class="cover-title" aria-label="我们的第一次旅行"><span style="animation-delay:.2s">我</span><span style="animation-delay:.3s">们</span><span style="animation-delay:.4s">的</span><span style="animation-delay:.5s">第</span><span style="animation-delay:.6s">一</span><span style="animation-delay:.7s">次</span><span style="animation-delay:.8s">旅</span><span style="animation-delay:.9s">行</span></h1>
   <div class="cover-foot">
     <p class="cover-city" lang="vi">Hồ Chí Minh</p>
@@ -26,29 +27,21 @@
   </div>
 </header>
 
-<nav class="topnav" aria-label="跳到章节"><ol><li><a href="index.html" aria-current="page">封面</a></li><li><a href="story.html"><span class="n">一</span>故事</a></li><li><a href="trip.html"><span class="n">二</span>行程</a></li><li><a href="vietnam.html"><span class="n">三</span>越南</a></li><li><a href="prepare.html"><span class="n">四</span>准备</a></li></ol></nav>
+<nav class="topnav" aria-label="跳到章节"><ol><li><a href="index.html" aria-current="page">封面</a></li><li><a href="story.html"><span class="n">一</span>故事</a></li><li><a href="trip.html"><span class="n">二</span>行程</a></li><li><a href="food.html"><span class="n">食</span>美食</a></li><li><a href="vietnam.html"><span class="n">三</span>越南</a></li><li><a href="prepare.html"><span class="n">四</span>准备</a></li></ol></nav>
 <main>
 
-<div class="spread wide front">
-<section class="mustdo" aria-labelledby="mustdo-h">
-  <h2 id="mustdo-h">必办清单</h2>
-  <ul class="ticks">
-    <li><label class="tick"><input type="checkbox" data-key="flight" checked><span class="tick-text">机票<small>已订，AirAsia</small></span></label></li>
-    <li><label class="tick"><input type="checkbox" data-key="hotel"><span class="tick-text">酒店<small>Silverland Jolie</small></span></label></li>
-    <li><label class="tick"><input type="checkbox" data-key="leave"><span class="tick-text">请假</span></label></li>
-  </ul>
-</section>
-
+<div class="col front">
 <nav class="contents" aria-labelledby="toc-h">
   <div>
     <h2 id="toc-h">旅行目录</h2>
     <ol>
       <li><a href="story.html"><span class="num">一</span><span class="t">我们的故事<span class="en">Our Story</span></span></a></li>
       <li><a href="trip.html"><span class="num">二</span><span class="t">行程<span class="en">The Journey</span></span></a></li>
+      <li><a href="food.html"><span class="num">食</span><span class="t">美食清单<span class="en">Food Guide</span></span></a></li>
       <li><a href="vietnam.html"><span class="num">三</span><span class="t">认识越南<span class="en">Best to Know</span></span></a></li>
       <li><a href="prepare.html"><span class="num">四</span><span class="t">出发准备<span class="en">Before We Fly</span></span></a></li>
-      <li><a href="prepare.html#end"><span class="num">终</span><span class="t">你知道吗？<span class="en">Did You Know?</span></span></a></li>
       <li><a href="prepare.html#memory"><span class="num">后</span><span class="t">回来以后，一起写<span class="en">After</span></span></a></li>
+      <li><a href="prepare.html#end"><span class="num">终</span><span class="t">你知道吗？<span class="en">Did You Know?</span></span></a></li>
     </ol>
   </div>
 </nav>

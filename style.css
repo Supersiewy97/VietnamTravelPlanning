@@ -27,7 +27,7 @@ p{margin:0 0 .9em}
 .col{width:min(100% - 2.5rem,var(--measure));margin-inline:auto}
 .wide{width:min(100% - 2.5rem,var(--wide));margin-inline:auto}
 .note{font-size:.875rem;color:var(--muted);line-height:1.7}
-.tbc{display:inline-block;font-size:.875rem;line-height:1.5;color:var(--tbc-ink);border:1px solid var(--tbc-line);border-radius:3px;padding:0 .4em;margin-left:.3em;vertical-align:.15em;white-space:nowrap}
+.tbc{display:inline;font-size:.875rem;line-height:1.7;color:var(--muted);margin-left:.5em;white-space:normal}
 .cost{font-family:var(--serif);font-weight:600;color:var(--wine);white-space:nowrap}
 
 /* ---------- Cover ---------- */
@@ -352,8 +352,7 @@ html{caret-color:var(--wine);scrollbar-color:var(--rose) var(--paper)}
 .costs li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line);line-height:1.7}
 .costs small{display:block;font-size:.875rem;color:var(--muted)}
 .costs small .note{font-size:inherit}
-.costs .tbc{margin:.25rem 0 0;white-space:normal}
-.costs li > span:first-child .tbc{display:table}
+.costs li > span:first-child .tbc{display:block;margin:.15rem 0 0}
 .sos-fold summary{font-size:1.45rem}
 .front{padding:1rem 0 0}
 .front .contents{padding:3rem 0 2rem}

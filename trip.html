@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
+<meta name="description" content="第二章：四天行程、机票、美食清单与预算。">
 <meta name="theme-color" content="#6b1e32">
-<title>行程 · 我们的第一次旅行</title>
+<title>行程｜我们的第一次旅行</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
@@ -13,21 +14,21 @@
 </head>
 <body data-page="2">
 
-<nav class="topnav" aria-label="跳到章节"><ol><li><a href="index.html">封面</a></li><li><a href="story.html">一 · 故事</a></li><li><a href="trip.html" aria-current="page">二 · 行程</a></li><li><a href="vietnam.html">三 · 越南</a></li><li><a href="prepare.html">四 · 准备</a></li></ol></nav>
+<nav class="topnav" aria-label="跳到章节"><ol><li><a href="index.html">封面</a></li><li><a href="story.html"><span class="n">一</span>故事</a></li><li><a href="trip.html" aria-current="page"><span class="n">二</span>行程</a></li><li><a href="vietnam.html"><span class="n">三</span>越南</a></li><li><a href="prepare.html"><span class="n">四</span>准备</a></li></ol></nav>
 <main>
 
 <section class="chapter" id="trip">
   <figure class="opener reveal">
     <img src="images/post-office-hall.jpg" width="1400" height="933" alt="西贡中央邮局拱顶大厅" loading="lazy" decoding="async">
     <div class="opener-text col">
-      <p class="ch-no">第二章</p>
+      <p class="ch-no"><span class="vh">第二章</span><span aria-hidden="true">二</span></p>
       <h2>行程</h2>
       <p class="ch-en">The Journey</p>
     </div>
   </figure>
 
-  <div class="col">
-    <div class="sec" style="margin-top:0">
+  <div class="spread wide">
+    <div class="sec">
       <h3 class="sec-h">必办清单</h3>
       <ul class="ticks">
         <li><label class="tick"><input type="checkbox" data-key="flight" checked><span class="tick-text">机票（已订）</span></label></li>
@@ -161,7 +162,7 @@
     </details>
   </div>
 
-  <div class="col sec">
+  <div class="col sec pause">
     <h3 class="sec-h">这几天想做的事</h3>
     <ul class="todo-words">
       <li>用照片记下每一天</li><li>吃好吃的</li><li>和当地人聊几句</li><li>逛街买衣服</li><li>穿奥黛拍照（已预约）</li>
@@ -169,7 +170,7 @@
   </div>
 
   <div class="wide sec" id="food">
-    <div class="col" style="width:100%;max-width:var(--measure);margin:0">
+    <div class="food-head">
       <h3 class="sec-h">美食清单<span class="en">Food Guide</span></h3>
       <p class="note">吃过一样，就勾一样。价钱按 RM 估算，各家份量不同，以现场为准。</p>
     </div>
@@ -185,7 +186,8 @@
     </ul>
   </div>
 
-  <div class="col sec">
+  <div class="spread wide sec">
+  <div class="sec">
     <h3 class="sec-h">四家，一定要去</h3>
     <ul class="must4">
       <li><span class="vi" lang="vi">Phở Hòa Pasteur</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Pho+Hoa+Pasteur+Ho+Chi+Minh">地图</a></li>
@@ -195,7 +197,7 @@
     </ul>
   </div>
 
-  <div class="col sec">
+  <div class="sec">
     <h3 class="sec-h">出门的琐事</h3>
     <details>
       <summary>交通与钱<small>Grab、现金</small></summary>
@@ -205,6 +207,7 @@
       <summary>入境和上网<small>免签、护照、eSIM</small></summary>
       <div class="acc-body"><p>拿马来西亚护照，一般可以免签停留 30 天。入境时护照要有至少 6 个月效期，还要留空白页。</p><p>两个人四天的 eSIM，约 <span class="cost">RM 20–40</span>。<span class="tbc">入境规定、价格出发前复核</span></p></div>
     </details>
+  </div>
   </div>
 
   <div class="col sec" id="budget">
@@ -216,7 +219,7 @@
       <li><div class="lab"><span>餐饮</span><span class="cost">RM 480–800</span></div><div class="bar" title="餐饮 RM 480–800"><span class="hi" style="width:25%"></span><span class="lo" style="width:15%"></span></div></li>
       <li><div class="lab"><span>其他<small>游船、奥黛、交通、门票、手信、保险</small></span><span class="cost">约 RM 1,560–2,500</span></div><div class="bar" title="其他 RM 1,560–2,500"><span class="hi" style="width:78.1%"></span><span class="lo" style="width:48.8%"></span></div></li>
     </ul>
-    <p class="legend-note"><span><i style="background:var(--wine)"></i>最低估算</span><span><i style="background:color-mix(in srgb,var(--rose) 45%,#fff)"></i>到最高估算</span></p>
+    <p class="legend-note"><span><i style="background:var(--wine)"></i>最低估算</span><span><i style="background:color-mix(in srgb,var(--rose) 45%,var(--card))"></i>到最高估算</span></p>
     <p class="note">最后花多少，主要看住哪里、买多少、保险怎么买。</p>
   </div>
 </section>
